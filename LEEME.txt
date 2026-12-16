@@ -1,0 +1,15 @@
+PLAN DE FUMIGACIÓN · PROYECTO ANDROID (genera el APK en la nube)
+
+Necesitas: una cuenta gratis en github.com y una computadora (o Android Studio).
+
+OPCIÓN 1 · GitHub (sin instalar nada)
+1. Descomprime este zip en tu computadora.
+2. En github.com: botón "+" > New repository. Ponle un nombre (ej. fumigacion), marca Public y crea.
+3. En el repositorio nuevo: "uploading an existing file". Arrastra TODO el contenido de la carpeta descomprimida (incluida la carpeta oculta .github).
+   Si no se sube la carpeta .github: en el repo ve a Actions > "set up a workflow yourself", pega el texto de build.yml y guarda.
+4. Toca "Commit changes". Se abre Actions y empieza a compilar solo (3 a 6 minutos).
+5. Cuando termine (check verde), entra a esa ejecución y baja hasta "Artifacts". Descarga Plan-Fumigacion-APK (un zip con app-debug.apk).
+6. Pasa app-debug.apk al celular, permite "instalar apps desconocidas" y ábrelo.
+
+OPCIÓN 2 · Android Studio
+Abre esta carpeta como proyecto y usa Build > Build APK(s).
